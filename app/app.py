@@ -601,7 +601,18 @@ with tabs[6]:
             if hp.exists():
                 h = pd.read_csv(hp)
                 h["condition"] = h["condition"].map(names)
+                h = h.rename(columns={"condition": "Condition", "n": "Claims judged",
+                                      "human_supported": "Supported (me)",
+                                      "human_partially_supported": "Partially (me)",
+                                      "human_unsupported": "Unsupported (me)",
+                                      "judge_supported": "Supported (judge)",
+                                      "judge_partially_supported": "Partially (judge)",
+                                      "judge_unsupported": "Unsupported (judge)"})
                 st.dataframe(h.round(3), hide_index=True, width="stretch")
+                st.caption("Same 40 sampled claims per version, judged blind by me and by gpt-4.1. The judge is more "
+                           "lenient than me (12 claims it called supported I judged partially supported), so my "
+                           "numbers are primary. With 40 claims per version the differences are not statistically "
+                           "significant (Fisher's exact test, p = 0.25 for ungrounded vs. grounded + verified).")
     else:
         st.info("Not computed yet.")
 

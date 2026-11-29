@@ -1,0 +1,121 @@
+review_id,n_missed,missed
+L08-011,0,
+L07-013,1,reliability: negative
+L06-121,1,seller_support: negative
+L03-084,1,other: negative
+L01-166,2,"keyboard_touchpad: negative
+reliability: negative"
+L04-111,1,other: negative
+L07-092,1,reliability: negative
+L03-005,1,performance: positive
+L07-011,0,
+L03-149,1,reliability: negative
+L07-150,1,build_design: positive
+L06-017,2,"seller_support: negative
+performance: positive"
+L06-089,1,price_value: negative
+L01-085,2,"performance: positive
+reliability: negative"
+L04-141,0,
+L06-001,1,seller_support: positive
+L08-029,1,software_os: positive
+L02-065,1,seller_support: negative
+L02-047,1,reliability: negative
+L05-072,1,performance: positive
+L07-014,0,
+L02-054,1,software_os: negative
+L01-128,0,
+L08-008,1,build_design: negative
+L01-184,2,"reliability: negative
+seller_support: negative"
+L03-023,1,performance: negative
+L07-199,2,"performance: positive
+reliability: negative"
+L02-105,1,seller_support: negative
+L07-049,0,
+L08-044,1,build_design: positive
+L05-085,0,
+L08-168,1,price_value: positive
+L08-196,1,price_value: neutral
+L02-094,2,"price_value: neutral
+reliability: positive"
+L03-133,2,"reliability: negative
+other: negative"
+L08-134,1,performance: positive
+L04-172,0,
+L04-188,3,"keyboard_touchpad: negative
+software_os: negative
+reliability: negative"
+L05-004,2,"portability: positive
+software_os: positive"
+L02-136,1,price_value: positive
+L02-023,0,
+L05-039,0,
+L04-004,4,"price_value: positive
+portability: positive
+software_os: positive
+seller_support: positive"
+L01-170,0,
+L04-040,1,reliability: negative
+L05-091,0,
+L02-130,0,
+L08-121,0,
+L01-113,1,price_value: positive
+L06-100,0,
+L07-146,1,performance: positive
+L03-161,0,
+L02-145,1,other: negative
+L03-094,0,
+L07-138,1,seller_support: negative
+L08-045,1,reliability: negative
+L04-035,1,storage_memory: negative
+L03-116,1,keyboard_touchpad: negative
+L07-048,0,
+L04-073,0,
+L03-175,2,"performance: positive
+build_design: positive"
+L03-099,2,"performance: positive
+portability: positive"
+L08-087,1,price_value: negative
+L01-180,1,performance: positive
+L01-183,2,"seller_support: positive
+price_value: neutral"
+L04-047,0,
+L03-038,1,other: negative
+L07-006,0,
+L02-179,1,price_value: positive
+L01-164,0,
+L07-088,1,reliability: negative
+L03-166,0,
+L01-102,1,price_value: positive
+L03-030,1,build_design: negative
+L03-191,1,price_value: negative
+L04-072,0,
+L05-123,1,price_value: negative
+L02-199,0,
+L08-158,0,
+L04-156,2,"performance: positive
+build_design: positive"
+L02-115,1,portability: positive
+L04-091,0,
+L06-005,0,
+L06-134,1,other: negative
+L04-194,2,"performance: positive
+reliability: negative"
+L04-085,2,"seller_support: negative
+price_value: negative"
+L01-025,1,software_os: positive
+L01-118,0,
+L08-064,1,performance: positive
+L01-024,1,build_design: positive
+L01-112,1,reliability: negative
+L02-045,0,
+L01-117,0,
+L06-059,0,
+L08-095,1,seller_support: negative
+L02-187,0,
+L04-099,1,price_value: positive
+L03-018,2,"software_os: negative
+build_design: positive"
+L03-112,1,seller_support: negative
+L01-127,1,seller_support: negative

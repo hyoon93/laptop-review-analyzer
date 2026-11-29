@@ -77,9 +77,18 @@ Labeling pages (my ground truth): `streamlit run app/label_sentiment.py`, `app/l
 Application data and the external benchmark are reported separately.
 
 - **A. Sentiment, 300 hand-labeled reviews** (60 per star level, labeled without seeing the stars): gpt-4.1-mini accuracy 0.847, macro-F1 0.660; baselines DistilBERT 0.817 / 0.618, star rating 0.753 / 0.626, VADER 0.663 / 0.498.
+- **A. Aspects, 100 of those reviews** (384 extracted aspects judged by me): precision 0.93, polarity accuracy 0.99, approximate recall 0.80 (87 aspects missed). 95% of evidence quotes appear verbatim. 38% of 4–5★ reviews contain at least one negative aspect.
 - **B. SemEval-2014 Laptops test** (800 sentences, zero-shot, prompts not tuned on it): aspect-term F1 0.594 exact / 0.678 partial match; aspect polarity accuracy 0.809.
-- **C. Ungrounded vs. grounded vs. grounded + verified summaries** (8 laptops, 101–107 claims each; gpt-4.1 judge, 12 evidence reviews per claim gathered the same way for every version): supported 82% / 80% / 88%, unsupported 0.9% / 0.9% / 0%; citation precision 83% → 90% after verification. Grounding alone did not raise the supported rate (the ungrounded model also read real reviews); what it adds is traceability, and that is what makes verification possible. The judge is being checked against my blind judgments of 111 claims (Cohen's κ).
-- **D. Cost**: the whole offline pipeline cost under $1.
+- **C. Ungrounded vs. grounded vs. grounded + verified summaries** (8 laptops, 101–107 claims per version):
+
+  | Supported claims | Ungrounded | Grounded | Grounded + verified |
+  |---|---|---|---|
+  | My blind judgments (40 sampled claims per version) | 75% | 78% | **88%** |
+  | gpt-4.1 judge (all claims, 12 evidence reviews each) | 82% | 80% | **88%** |
+  | Citation precision (judge) | n/a | 83% | **90%** |
+
+  Judge vs. me on 111 claims: 82% agreement, Cohen's κ 0.41 (moderate). The judge is more lenient: it called 12 claims "supported" that I judged only partially supported. So the human numbers are primary. Both raters rank grounded + verified highest, but with 40 claims per version the differences are not statistically significant (Fisher's exact test, p = 0.25 for ungrounded vs. verified). Grounding alone barely changed the supported rate, because the ungrounded model also read real reviews. What grounding adds is traceability: every claim can be checked against the reviews it cites, which is what makes verification possible.
+- **D. Cost**: the offline pipeline for all 1,538 reviews cost about $0.51 (Batch API); the evaluation (SemEval + gpt-4.1 judge) about $1.19; total OpenAI spend including tests $1.73.
 
 ## 6. Known limitations
 

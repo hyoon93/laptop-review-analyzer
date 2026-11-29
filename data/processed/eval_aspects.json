@@ -1,5 +1,89 @@
 {
-  "aspect_quality": null,
+  "aspect_quality": {
+    "reviews_judged": 100,
+    "aspects_extracted": 384,
+    "precision": 0.9322916666666666,
+    "polarity_accuracy": 0.9916201117318436,
+    "missed": 87,
+    "approx_recall": 0.8044943820224719,
+    "by_category": [
+      {
+        "category": "audio_camera",
+        "extracted": 17,
+        "precision": 1.0
+      },
+      {
+        "category": "battery",
+        "extracted": 17,
+        "precision": 0.882
+      },
+      {
+        "category": "build_design",
+        "extracted": 25,
+        "precision": 1.0
+      },
+      {
+        "category": "display",
+        "extracted": 44,
+        "precision": 1.0
+      },
+      {
+        "category": "keyboard_touchpad",
+        "extracted": 40,
+        "precision": 0.975
+      },
+      {
+        "category": "other",
+        "extracted": 9,
+        "precision": 0.556
+      },
+      {
+        "category": "performance",
+        "extracted": 57,
+        "precision": 0.912
+      },
+      {
+        "category": "portability",
+        "extracted": 13,
+        "precision": 1.0
+      },
+      {
+        "category": "ports_connectivity",
+        "extracted": 30,
+        "precision": 0.867
+      },
+      {
+        "category": "price_value",
+        "extracted": 26,
+        "precision": 0.962
+      },
+      {
+        "category": "reliability",
+        "extracted": 20,
+        "precision": 0.9
+      },
+      {
+        "category": "seller_support",
+        "extracted": 19,
+        "precision": 0.842
+      },
+      {
+        "category": "software_os",
+        "extracted": 27,
+        "precision": 0.889
+      },
+      {
+        "category": "storage_memory",
+        "extracted": 25,
+        "precision": 0.96
+      },
+      {
+        "category": "thermals_noise",
+        "extracted": 15,
+        "precision": 1.0
+      }
+    ]
+  },
   "aspects_total": 4781,
   "aspects_per_review": 3.1085825747724316,
   "evidence_verbatim": 0.9479188454298264,

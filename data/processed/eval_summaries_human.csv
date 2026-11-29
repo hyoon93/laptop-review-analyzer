@@ -1,0 +1,4 @@
+condition,n,human_supported,human_partially_supported,human_unsupported,judge_supported,judge_partially_supported,judge_unsupported
+ungrounded,40,0.75,0.225,0.025,0.85,0.15,0.0
+grounded,40,0.775,0.225,0.0,0.825,0.175,0.0
+grounded_verified,40,0.875,0.125,0.0,0.875,0.125,0.0

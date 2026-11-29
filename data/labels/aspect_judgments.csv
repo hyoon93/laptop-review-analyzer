@@ -1,0 +1,385 @@
+review_id,aspect_no,category,term,polarity,is_real,polarity_ok
+L08-011,0,price_value,price,positive,yes,yes
+L08-011,1,software_os,,positive,yes,yes
+L08-011,2,performance,,positive,yes,yes
+L08-011,3,seller_support,packaging,positive,yes,yes
+L08-011,4,seller_support,support,positive,yes,yes
+L07-013,0,software_os,Windows 10,positive,yes,yes
+L07-013,1,software_os,face recognition sign in,negative,yes,yes
+L07-013,2,build_design,monitor,negative,yes,yes
+L07-013,3,portability,,positive,yes,yes
+L07-013,4,performance,boot up,negative,no,
+L07-013,5,display,touch screen,positive,yes,yes
+L07-013,6,seller_support,Microsoft support,positive,yes,yes
+L07-013,7,battery,magnetic charging chord,negative,yes,yes
+L06-121,0,reliability,,negative,no,
+L06-121,1,software_os,system,neutral,yes,yes
+L03-084,0,price_value,Price,neutral,yes,yes
+L01-166,0,ports_connectivity,mouse,negative,no,
+L04-111,0,keyboard_touchpad,keys,negative,yes,yes
+L04-111,1,ports_connectivity,USB C port,negative,yes,yes
+L04-111,2,battery,charging,negative,yes,yes
+L04-111,3,seller_support,support,negative,yes,yes
+L04-111,4,reliability,,negative,yes,yes
+L04-111,5,price_value,,negative,yes,yes
+L07-092,0,keyboard_touchpad,keyboard,negative,yes,yes
+L03-005,0,display,1080 resolution screen,positive,yes,yes
+L03-005,1,storage_memory,32MB SSD,neutral,yes,yes
+L03-005,2,software_os,"Google Chrome, Gmail, YouTube, and a Play Store",neutral,yes,yes
+L03-005,3,performance,,neutral,yes,yes
+L03-005,4,display,touch screen,neutral,yes,yes
+L03-005,5,ports_connectivity,USB-C port,neutral,yes,yes
+L03-005,6,ports_connectivity,micro-SD card reader,neutral,yes,yes
+L03-005,7,audio_camera,dual B&O speakers,positive,yes,no
+L03-005,8,audio_camera,built-in camera,neutral,yes,yes
+L03-005,9,battery,8.5-hour battery life,positive,yes,yes
+L03-005,10,storage_memory,4GB of RAM,neutral,yes,yes
+L03-005,11,keyboard_touchpad,soft touch keyboard,positive,yes,yes
+L03-005,12,performance,,neutral,yes,yes
+L03-005,13,performance,,negative,yes,yes
+L03-005,14,price_value,,positive,yes,yes
+L07-011,0,ports_connectivity,full-screen display on a standard Samsung external monitor,negative,yes,yes
+L07-011,1,thermals_noise,,negative,yes,yes
+L07-011,2,seller_support,Microsoft Tech Support,negative,yes,yes
+L03-149,0,display,screen,negative,yes,yes
+L07-150,0,portability,light weight,positive,yes,yes
+L07-150,1,display,screen,positive,yes,yes
+L07-150,2,performance,,negative,yes,yes
+L07-150,3,software_os,,negative,yes,yes
+L06-017,0,thermals_noise,fan,negative,yes,yes
+L06-017,1,display,colors,positive,yes,yes
+L06-017,2,audio_camera,camera,neutral,yes,yes
+L06-017,3,software_os,,positive,yes,yes
+L06-017,4,price_value,,negative,no,
+L06-089,0,thermals_noise,,negative,yes,yes
+L06-089,1,thermals_noise,,negative,yes,yes
+L01-085,0,keyboard_touchpad,touchpad,negative,yes,yes
+L01-085,1,display,screen,positive,yes,yes
+L01-085,2,software_os,,negative,no,
+L04-141,0,performance,,positive,yes,yes
+L04-141,1,ports_connectivity,usb-c to video output,negative,yes,yes
+L04-141,2,ports_connectivity,HDMI and a USB port,positive,yes,yes
+L08-029,0,display,touchscreen,negative,yes,yes
+L08-029,1,portability,super light weight,positive,yes,yes
+L08-029,2,performance,,positive,yes,yes
+L08-029,3,performance,,positive,yes,yes
+L02-065,0,keyboard_touchpad,back light,negative,yes,yes
+L02-065,1,keyboard_touchpad,F7 key,neutral,yes,no
+L02-047,0,keyboard_touchpad,touchpad,negative,yes,yes
+L05-072,0,reliability,,negative,yes,yes
+L05-072,1,storage_memory,RAM,positive,yes,yes
+L05-072,2,display,screen,positive,yes,yes
+L05-072,3,keyboard_touchpad,keyboard,positive,yes,yes
+L05-072,4,keyboard_touchpad,trackpad,negative,yes,yes
+L05-072,5,keyboard_touchpad,home and end keys,negative,yes,yes
+L05-072,6,keyboard_touchpad,space bar,negative,yes,yes
+L05-072,7,price_value,,positive,yes,yes
+L05-072,8,thermals_noise,,positive,yes,yes
+L07-014,0,build_design,Slim,positive,yes,yes
+L07-014,1,portability,light,positive,yes,yes
+L07-014,2,other,,positive,yes,yes
+L02-054,0,performance,,negative,yes,yes
+L02-054,1,display,Screen,negative,yes,yes
+L02-054,2,reliability,,negative,yes,yes
+L01-128,0,build_design,hinge,negative,yes,yes
+L01-128,1,ports_connectivity,WiFi,negative,yes,yes
+L01-128,2,reliability,,negative,yes,yes
+L08-008,0,portability,Very lightweight,positive,yes,yes
+L08-008,1,display,screen,negative,yes,yes
+L08-008,2,performance,,negative,yes,yes
+L08-008,3,price_value,,negative,yes,yes
+L01-184,0,display,touch screen,negative,yes,yes
+L01-184,1,performance,,negative,yes,yes
+L01-184,2,build_design,hinge,negative,yes,yes
+L01-184,3,display,large screen,positive,yes,yes
+L03-023,0,other,social media,negative,no,
+L03-023,1,build_design,looks,positive,yes,yes
+L07-199,0,battery,charger,negative,yes,yes
+L02-105,0,keyboard_touchpad,backlight,negative,yes,yes
+L02-105,1,audio_camera,camera,negative,yes,yes
+L02-105,2,ports_connectivity,socket for the earphones,negative,yes,yes
+L07-049,0,performance,,positive,yes,yes
+L07-049,1,portability,lightweight,positive,yes,yes
+L07-049,2,thermals_noise,fan,positive,yes,yes
+L07-049,3,thermals_noise,runs cool,positive,yes,yes
+L07-049,4,build_design,looks,positive,yes,yes
+L07-049,5,display,display,positive,yes,yes
+L08-044,0,storage_memory,8GB of ram,positive,yes,yes
+L08-044,1,battery,battery life,negative,yes,yes
+L08-044,2,keyboard_touchpad,touch pad,negative,yes,yes
+L08-044,3,build_design,hinge,negative,yes,yes
+L05-085,0,price_value,price,positive,yes,yes
+L05-085,1,build_design,build quality,positive,yes,yes
+L05-085,2,performance,performance,positive,yes,yes
+L05-085,3,display,Screen,positive,yes,yes
+L05-085,4,keyboard_touchpad,Keyboard,positive,yes,yes
+L05-085,5,battery,Battery,positive,yes,yes
+L05-085,6,performance,Ryzen CPU,positive,yes,yes
+L05-085,7,performance,GTX 1650,positive,yes,yes
+L05-085,8,storage_memory,ram,positive,yes,yes
+L05-085,9,storage_memory,HDD's,positive,yes,yes
+L05-085,10,thermals_noise,thermals,negative,yes,yes
+L05-085,11,performance,power settings,neutral,yes,yes
+L05-085,12,software_os,GPU Drivers,positive,yes,no
+L08-168,0,performance,,positive,yes,yes
+L08-196,0,performance,,negative,yes,yes
+L08-196,1,performance,,positive,yes,yes
+L02-094,0,ports_connectivity,wifi adapter,negative,yes,yes
+L02-094,1,keyboard_touchpad,touchpad,negative,yes,yes
+L02-094,2,performance,processor,negative,yes,yes
+L02-094,3,performance,graphics card,negative,yes,yes
+L02-094,4,storage_memory,drive,negative,yes,yes
+L02-094,5,storage_memory,memory kit,negative,yes,yes
+L03-133,0,keyboard_touchpad,touchpad,negative,yes,yes
+L03-133,1,seller_support,warranty,negative,yes,yes
+L03-133,2,seller_support,,negative,yes,yes
+L03-133,3,other,mouse,positive,no,
+L08-134,0,software_os,windows 11,positive,yes,yes
+L04-172,0,reliability,,negative,yes,yes
+L04-172,1,seller_support,warranty,negative,yes,yes
+L04-188,0,build_design,hinge,negative,yes,yes
+L04-188,1,seller_support,Lenovo service,negative,yes,yes
+L04-188,2,other,mouse,negative,no,
+L04-188,3,other,ads for money to buy products,negative,no,
+L04-188,4,ports_connectivity,usb port,negative,yes,yes
+L05-004,0,performance,power,positive,yes,yes
+L05-004,1,audio_camera,sound,positive,yes,yes
+L05-004,2,display,colors,positive,yes,yes
+L05-004,3,battery,battery,positive,yes,yes
+L05-004,4,thermals_noise,,positive,yes,yes
+L05-004,5,keyboard_touchpad,key board,positive,yes,yes
+L02-136,0,performance,Celeron 1 GHz processor,neutral,yes,yes
+L02-136,1,storage_memory,4 GB RAM,neutral,yes,yes
+L02-136,2,software_os,Windows “S Mode”,positive,yes,yes
+L02-136,3,performance,processor,negative,yes,yes
+L02-136,4,storage_memory,memory,negative,yes,yes
+L02-136,5,software_os,MS Office installed,negative,yes,yes
+L02-023,0,performance,,negative,yes,yes
+L02-023,1,software_os,calculator,negative,yes,yes
+L02-023,2,seller_support,,negative,no,
+L05-039,0,display,Screen,negative,yes,yes
+L05-039,1,keyboard_touchpad,Mouse pad,negative,yes,yes
+L05-039,2,thermals_noise,Fan noise,negative,yes,yes
+L05-039,3,reliability,,negative,yes,yes
+L04-004,0,reliability,mainboard,negative,yes,yes
+L04-004,1,battery,battery,negative,no,
+L04-004,2,battery,USB-C charger,negative,yes,yes
+L04-004,3,audio_camera,audio,negative,yes,yes
+L04-004,4,reliability,crashing issues when waking from sleep,negative,yes,yes
+L04-004,5,ports_connectivity,Wifi,negative,yes,yes
+L04-004,6,ports_connectivity,wireless card,positive,no,
+L04-004,7,performance,processor,positive,yes,yes
+L04-004,8,storage_memory,PCIe NVMe SSD,positive,yes,yes
+L04-004,9,audio_camera,webcam privacy cover,positive,yes,yes
+L04-004,10,other,Fingerprint reader,positive,yes,yes
+L04-004,11,thermals_noise,Fans,positive,yes,yes
+L04-004,12,build_design,build,positive,yes,yes
+L04-004,13,keyboard_touchpad,Keyboard back-light,positive,yes,yes
+L04-004,14,ports_connectivity,ports,positive,yes,yes
+L04-004,15,build_design,Hinges,positive,yes,yes
+L04-004,16,display,Touchscreen,positive,yes,yes
+L04-004,17,audio_camera,Speakers,positive,yes,yes
+L04-004,18,audio_camera,Dolby equalizer software,positive,yes,yes
+L04-004,19,display,Screen brightness,neutral,yes,yes
+L04-004,20,display,Colors,positive,yes,yes
+L04-004,21,battery,Battery life,positive,yes,yes
+L04-004,22,ports_connectivity,Wireless/Bluetooth,negative,yes,yes
+L04-004,23,keyboard_touchpad,Keyboard/Trackpad,positive,yes,yes
+L04-004,24,keyboard_touchpad,Trackpad,positive,yes,yes
+L04-004,25,performance,Graphics/Gaming,positive,yes,yes
+L04-004,26,audio_camera,webcam,negative,yes,yes
+L04-004,27,storage_memory,RAM,negative,yes,yes
+L04-004,28,display,Screen,negative,yes,yes
+L04-004,29,ports_connectivity,Wireless card,negative,yes,yes
+L04-004,30,seller_support,tech support,negative,yes,yes
+L01-170,0,software_os,,negative,yes,yes
+L04-040,0,display,screen,negative,yes,yes
+L04-040,1,performance,speed,positive,yes,yes
+L04-040,2,performance,4500U processor,positive,yes,yes
+L04-040,3,build_design,hinge,negative,yes,yes
+L04-040,4,audio_camera,microphone,negative,yes,yes
+L04-040,5,audio_camera,camera,negative,yes,yes
+L04-040,6,ports_connectivity,USB-C port,negative,yes,yes
+L04-040,7,seller_support,,negative,yes,yes
+L05-091,0,thermals_noise,fan noise,negative,yes,yes
+L05-091,1,battery,battery life,negative,yes,yes
+L05-091,2,performance,,positive,yes,yes
+L02-130,0,seller_support,,negative,yes,yes
+L02-130,1,software_os,Microsoft 365 features,negative,yes,yes
+L08-121,0,reliability,,negative,yes,yes
+L08-121,1,ports_connectivity,,negative,yes,yes
+L01-113,0,storage_memory,ram slots,positive,yes,yes
+L01-113,1,display,FHD screen,positive,yes,yes
+L01-113,2,storage_memory,ram,positive,yes,yes
+L01-113,3,software_os,S mode,positive,yes,yes
+L01-113,4,performance,,positive,yes,yes
+L06-100,0,portability,,positive,yes,yes
+L06-100,1,seller_support,,positive,yes,yes
+L07-146,0,build_design,build quality,positive,yes,yes
+L07-146,1,portability,lightweight,positive,yes,yes
+L07-146,2,ports_connectivity,quick disconnect power cable,positive,yes,yes
+L02-145,0,software_os,,negative,no,
+L02-145,1,seller_support,Tech Support,negative,yes,yes
+L02-145,2,price_value,,neutral,yes,yes
+L07-138,0,keyboard_touchpad,backspace key,negative,yes,yes
+L07-138,1,reliability,,negative,no,
+L08-045,0,performance,,negative,no,
+L04-035,0,build_design,build fit and finish,positive,yes,yes
+L04-035,1,build_design,"smaller, depth and with",positive,yes,yes
+L04-035,2,build_design,case,positive,yes,yes
+L04-035,3,build_design,hinges,positive,yes,yes
+L04-035,4,build_design,plastic,negative,yes,yes
+L04-035,5,keyboard_touchpad,keys,neutral,yes,yes
+L04-035,6,performance,R5 3500u,positive,no,
+L04-035,7,performance,4500u,positive,yes,yes
+L04-035,8,performance,,positive,yes,yes
+L04-035,9,performance,,positive,yes,yes
+L04-035,10,storage_memory,256gb NVME SSD,positive,yes,yes
+L04-035,11,storage_memory,16gb Dual channel DDR4,positive,yes,yes
+L04-035,12,display,screen,neutral,yes,yes
+L04-035,13,display,brightness of the screen,negative,yes,yes
+L04-035,14,other,stylus,positive,yes,yes
+L04-035,15,battery,battery,positive,yes,yes
+L04-035,16,battery,USB-C charger,positive,yes,yes
+L04-035,17,ports_connectivity,Ports,neutral,yes,yes
+L04-035,18,ports_connectivity,full SD slot,negative,yes,yes
+L04-035,19,keyboard_touchpad,back-light on keyboard,negative,yes,yes
+L04-035,20,keyboard_touchpad,"hot keys for turning the touch pad/touch screen, on/off",negative,yes,yes
+L04-035,21,audio_camera,Speakers,negative,yes,yes
+L04-035,22,price_value,,positive,yes,yes
+L03-116,0,reliability,,negative,yes,yes
+L03-116,1,reliability,,negative,yes,yes
+L03-116,2,price_value,,negative,yes,yes
+L04-073,0,ports_connectivity,Wifi,negative,yes,yes
+L04-073,1,build_design,build quality,neutral,yes,yes
+L03-175,0,display,touch screen,positive,yes,yes
+L03-099,0,display,touchscreen,positive,yes,yes
+L03-099,1,keyboard_touchpad,keyboard,positive,yes,yes
+L03-099,2,price_value,price,positive,yes,yes
+L08-087,0,keyboard_touchpad,v key,negative,yes,yes
+L08-087,1,keyboard_touchpad,keyboard,negative,yes,yes
+L01-180,0,build_design,hinges,negative,yes,yes
+L01-180,1,reliability,,negative,yes,yes
+L01-183,0,storage_memory,RAM,positive,yes,yes
+L01-183,1,display,screen,negative,yes,yes
+L01-183,2,build_design,hinge,negative,yes,yes
+L01-183,3,keyboard_touchpad,keyboard,negative,no,
+L01-183,4,reliability,,negative,yes,yes
+L01-183,5,ports_connectivity,Wifi,negative,yes,yes
+L01-183,6,ports_connectivity,ethernet,positive,yes,yes
+L01-183,7,performance,,negative,yes,yes
+L04-047,0,other,pen,positive,yes,yes
+L04-047,1,display,full brightness,negative,yes,yes
+L04-047,2,battery,battery,negative,yes,yes
+L04-047,3,performance,,positive,yes,yes
+L04-047,4,price_value,price,positive,yes,yes
+L03-038,0,reliability,,negative,yes,yes
+L03-038,1,price_value,,negative,yes,yes
+L07-006,0,display,screen resolution,positive,yes,yes
+L07-006,1,performance,processor,positive,yes,yes
+L07-006,2,ports_connectivity,USB plug,negative,yes,yes
+L07-006,3,ports_connectivity,SD card slot,negative,yes,yes
+L01-164,0,software_os,Windows,neutral,yes,yes
+L01-164,1,storage_memory,space,negative,yes,yes
+L01-164,2,performance,RAM speed,negative,yes,yes
+L01-164,3,storage_memory,RAM,negative,yes,yes
+L07-088,0,display,touchscreen,negative,yes,yes
+L07-088,1,performance,speed,positive,yes,yes
+L07-088,2,portability,light weight,positive,yes,yes
+L07-088,3,display,screen,negative,yes,yes
+L07-088,4,seller_support,,positive,yes,yes
+L07-088,5,seller_support,,negative,no,
+L03-166,0,price_value,,positive,yes,yes
+L03-166,1,software_os,,positive,yes,yes
+L03-030,0,keyboard_touchpad,keyboard,negative,yes,yes
+L03-191,0,display,screen,negative,yes,yes
+L03-191,1,reliability,,negative,yes,yes
+L04-072,0,reliability,,negative,yes,yes
+L04-072,1,seller_support,,negative,yes,yes
+L05-123,0,software_os,Blue screen of death Microsoft software flaws,negative,yes,yes
+L05-123,1,portability,heavy,negative,yes,yes
+L05-123,2,ports_connectivity,wifi,negative,yes,yes
+L02-199,0,software_os,,negative,yes,yes
+L02-199,1,software_os,,negative,yes,yes
+L08-158,0,keyboard_touchpad,keyboard,negative,yes,yes
+L08-158,1,keyboard_touchpad,power button,negative,yes,yes
+L08-158,2,price_value,,neutral,yes,yes
+L04-156,0,keyboard_touchpad,keyboard,negative,yes,yes
+L04-156,1,display,touch screen,positive,yes,yes
+L04-156,2,other,pen,positive,yes,yes
+L02-115,0,display,touch screen,negative,yes,yes
+L04-091,0,performance,,negative,yes,yes
+L04-091,1,software_os,BIOS update,neutral,yes,yes
+L04-091,2,software_os,Windows update,negative,yes,yes
+L04-091,3,reliability,,negative,yes,yes
+L06-005,0,keyboard_touchpad,keyboard,positive,yes,yes
+L06-005,1,performance,i3 model,positive,yes,yes
+L06-005,2,storage_memory,storage,positive,yes,yes
+L06-005,3,build_design,build and aesthetic,positive,yes,yes
+L06-005,4,audio_camera,speakers,positive,yes,yes
+L06-005,5,price_value,,positive,yes,yes
+L06-005,6,thermals_noise,,negative,yes,yes
+L06-005,7,thermals_noise,,negative,yes,yes
+L06-005,8,thermals_noise,,neutral,yes,yes
+L06-134,0,ports_connectivity,wifi,negative,yes,yes
+L06-134,1,software_os,,negative,no,
+L04-194,0,display,touch screen,positive,yes,yes
+L04-194,1,build_design,hinge,negative,yes,yes
+L04-194,2,price_value,,negative,yes,yes
+L04-194,3,seller_support,warranty,positive,no,
+L04-085,0,build_design,hinges,negative,yes,yes
+L04-085,1,performance,processing power,positive,yes,yes
+L04-085,2,battery,battery life,positive,yes,yes
+L04-085,3,display,touchscreen,positive,yes,yes
+L04-085,4,audio_camera,Speakers,negative,yes,yes
+L04-085,5,display,screen,negative,yes,yes
+L04-085,6,keyboard_touchpad,touchpad,negative,yes,yes
+L04-085,7,software_os,software related issues,negative,yes,yes
+L01-025,0,battery,power cord,neutral,no,
+L01-025,1,display,screen,positive,yes,yes
+L01-025,2,audio_camera,speakers,positive,yes,yes
+L01-025,3,performance,,positive,yes,yes
+L01-025,4,price_value,,positive,yes,yes
+L01-118,0,portability,lightweight,positive,yes,yes
+L01-118,1,keyboard_touchpad,keyboard and touchpad,positive,yes,yes
+L01-118,2,build_design,silver color with a sleek design,positive,yes,yes
+L01-118,3,price_value,budget friendly,positive,yes,yes
+L08-064,0,price_value,,positive,yes,yes
+L01-024,0,performance,performance,positive,yes,yes
+L01-024,1,storage_memory,SSD,positive,yes,yes
+L01-024,2,storage_memory,ram,positive,yes,yes
+L01-024,3,display,screen,positive,yes,yes
+L01-024,4,keyboard_touchpad,keys,positive,yes,yes
+L01-024,5,keyboard_touchpad,keyboard,negative,yes,yes
+L01-024,6,price_value,price,positive,yes,yes
+L01-024,7,portability,weight,positive,yes,yes
+L01-112,0,display,monitor,negative,yes,yes
+L01-112,1,ports_connectivity,HDMI,negative,no,
+L01-112,2,performance,display chip,negative,no,
+L01-112,3,performance,Intel processor,positive,no,
+L01-112,4,storage_memory,solid state hard drive,positive,no,
+L02-045,0,battery,battery life,positive,yes,yes
+L02-045,1,price_value,Cheap,positive,yes,yes
+L02-045,2,portability,lightweight + portable,positive,yes,yes
+L02-045,3,storage_memory,SSD,positive,yes,yes
+L02-045,4,performance,,positive,yes,yes
+L02-045,5,performance,CPU,negative,yes,yes
+L02-045,6,performance,,negative,yes,yes
+L02-045,7,storage_memory,4 GB ram,negative,yes,yes
+L01-117,0,price_value,,positive,yes,yes
+L06-059,0,performance,processor,negative,yes,yes
+L06-059,1,audio_camera,camera,negative,yes,yes
+L06-059,2,display,retina display,positive,yes,yes
+L06-059,3,price_value,price,negative,yes,yes
+L08-095,0,software_os,IOS,negative,yes,yes
+L02-187,0,performance,,negative,yes,yes
+L02-187,1,performance,,positive,yes,yes
+L03-018,0,display,touch screen,negative,yes,yes
+L03-018,1,performance,response time,positive,yes,yes
+L03-018,2,ports_connectivity,mouse,neutral,no,
+L03-112,0,display,screen,negative,yes,yes
+L03-112,1,keyboard_touchpad,keyboard,negative,yes,yes
+L03-112,2,keyboard_touchpad,Mouse,negative,yes,yes
+L03-112,3,reliability,,negative,yes,yes
+L01-127,0,performance,,negative,yes,yes
+L01-127,1,price_value,,negative,yes,yes
